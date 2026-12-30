@@ -22,7 +22,7 @@ Het paneel werkt zichzelf elke vijf minuten bij, en ook meteen nadat Claude iets
 
 ## Wat je nodig hebt
 
-1. Een account bij [FactuurGereed](https://www.factuurgereed.nl).
+1. Een account bij [FactuurGereed](https://www.factuurgereed.nl), het factuur- en boekhoudprogramma voor zzp'ers, met [pakket Max](https://www.factuurgereed.nl/prijzen). In de gratis maand kies je alvast Max: je betaalt pas als de maand om is.
 2. De FactuurGereed-connector in Claude. In FactuurGereed staat onder **Instellingen, Koppelingen** hoe je die toevoegt.
 3. Claude Code: de Code-tab in de Claude desktop-app, of `claude` in de terminal.
 
@@ -57,4 +57,4 @@ Je kunt ook automatisch bijwerken aanzetten: typ `/plugin` in een sessie, ga naa
 
 ## Vragen
 
-Kijk op [FactuurGereed koppelen aan Claude](https://www.factuurgereed.nl/support/claude) of mail naar contact@websitegereed.nl.
+Wat je met Claude in FactuurGereed doet, staat op [de koppeling met Claude](https://www.factuurgereed.nl/features/claude). Kom je er niet uit, kijk dan op [FactuurGereed koppelen aan Claude](https://www.factuurgereed.nl/support/claude) of mail naar contact@websitegereed.nl.
